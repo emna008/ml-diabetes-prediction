@@ -22,6 +22,8 @@ from sklearn.pipeline import Pipeline
 from sklearn.svm import SVC
 
 from preprocessing import (
+import utils.transport
+import utils.session
     TARGET_COLUMN,
     add_engineered_features,
     build_preprocessor,
